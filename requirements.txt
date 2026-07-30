@@ -1,0 +1,6 @@
+duckdb                                                                                                                      
+jupyterlab
+pandas
+plotly
+ipython-sql
+jupysql

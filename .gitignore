@@ -1,0 +1,15 @@
+# Generated DuckDB database (~8 GB, exceeds GitHub LFS limits; rebuild via scripts/load_db.py)
+*.duckdb
+*.duckdb.wal
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
