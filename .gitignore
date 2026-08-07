@@ -9,6 +9,7 @@ __pycache__/
 venv/
 env/
 .ipynb_checkpoints/
+duckdb_tmp/
 
 # OS / editor
 .DS_Store
